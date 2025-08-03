@@ -1,0 +1,9 @@
+selenium==4.15.0
+robotframework==7.3.2
+robotframework-seleniumlibrary==6.2.0
+behave==1.2.6
+pytest==8.4.1
+pytest-html==4.1.1
+webdriver-manager==4.0.1
+allure-pytest==2.13.2
+PyYAML==6.0.1
